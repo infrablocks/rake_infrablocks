@@ -1,11 +1,4 @@
 PATH
-  remote: ../rake_arbitre
-  specs:
-    rake_arbitre (0.1.0.pre.1)
-      rake_dependencies (~> 3.7)
-      rake_factory (~> 0.33)
-
-PATH
   remote: .
   specs:
     rake_infrablocks (0.1.0.pre.1)
@@ -107,6 +100,9 @@ GEM
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
+    rake_arbitre (0.1.0.pre.2)
+      rake_dependencies (~> 3.7)
+      rake_factory (~> 0.33)
     rake_dependencies (3.13.0)
       down (~> 5.3)
       hamster (~> 3.0)
@@ -216,7 +212,6 @@ DEPENDENCIES
   bundler
   gem-release
   rake
-  rake_arbitre!
   rake_git
   rake_git_crypt
   rake_github
@@ -288,7 +283,7 @@ CHECKSUMS
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  rake_arbitre (0.1.0.pre.1)
+  rake_arbitre (0.1.0.pre.2) sha256=31d318caff451a7fc61cb6f289018e1d729c45057ec9ff172cd70732bbddf7c0
   rake_dependencies (3.13.0) sha256=d90419908cf56c39d360c3b84936ec6e2c9f15a7fdb525ad36336a32e34ecd2a
   rake_factory (0.33.0) sha256=97980a19b4d9c56ff42448450830092b5be58b45d05bc847afea9821ceb51538
   rake_git (0.2.0) sha256=7c8da2920a50b3cf580bbfdb3095772e9fd96d64de33825f900fa2fd0a7b33aa
