@@ -20,8 +20,11 @@ rules:
     level: error
   forbidden-uses:
     allow:
-      - actions/checkout
-      - infrablocks/github-actions/asdf_install
+      - actions/*
+      - infrablocks/github-actions/*
+    deny:
+      - actions/github-script
+      - actions/setup-*
   dependabot-cooldown:
     days: 7
   dangerous-triggers:

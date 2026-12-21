@@ -20,6 +20,12 @@ jobs:
         uses: infrablocks/github-actions/asdf_install@v1
       - name: Check
         run: ./go library:check
+      - name: Keep logs
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs
+          path: build/logs
       - name: Notify Slack
         if: ${{ !cancelled() }}
         # arbitre ignore=continue-on-error
