@@ -34,7 +34,7 @@ GEM
     down (5.6.3)
       addressable (~> 2.8)
       base64 (~> 0.3)
-    drb (2.3.0)
+    drb (2.3.2)
     excon (1.13.0)
     faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
@@ -62,7 +62,7 @@ GEM
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     immutable-struct (2.5.0)
-    json (3.3.1)
+    json (3.3.2)
     language_server-protocol (3.17.0.6)
     lino (4.1.0)
       childprocess (~> 5.0.0)
@@ -100,7 +100,7 @@ GEM
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
-    rake_arbitre (0.1.0.pre.2)
+    rake_arbitre (0.2.0)
       rake_dependencies (~> 3.7)
       rake_factory (~> 0.33)
     rake_dependencies (3.13.0)
@@ -179,7 +179,7 @@ GEM
       lino (>= 4.1)
     ruby_gpg2 (0.12.0)
       lino (>= 4.1)
-    rubyzip (3.7.1)
+    rubyzip (3.10.1)
     sawyer (0.9.3)
       addressable (>= 2.3.5)
       faraday (>= 0.17.3, < 3)
@@ -237,7 +237,7 @@ CHECKSUMS
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   down (5.6.3) sha256=f8b348cbc4842bb4eec15c9a74188e2640672bd4520da45738ddf384a23aaf3c
-  drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
+  drb (2.3.2) sha256=14c535ddc25c0a3eebace5b61d30697bd55762d6accf53fa95bca18109e318ef
   excon (1.13.0) sha256=2f0d99765043659672290d677a1c6fa389599c9e702dd325f44cd8baef7e68b7
   faraday (2.16.0) sha256=61129eff2d33a61d95d659de0abc553f53a9b9cca876495498a8b1ed711666a6
   faraday-net_http (3.5.0) sha256=2e7094c34e38754ee048cc3df47376f8657005d9375f8473bce1c3b526a22e36
@@ -257,7 +257,7 @@ CHECKSUMS
   hamster (3.0.0) sha256=5951e3a3ffd15ba854a976ac36ebae9469966f726034ffed0dccdb6d12d434d8
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   immutable-struct (2.5.0) sha256=f1ba683542991e4889859ba90ac3824a890b081d72430fd0d6768f65589cfed5
-  json (3.3.1) sha256=004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04
+  json (3.3.2) sha256=c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   lino (4.1.0) sha256=ca2698136142b8d9963c9521ced1852aa2194f9fe497de7a0b52b79dde5dae89
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
@@ -283,7 +283,7 @@ CHECKSUMS
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  rake_arbitre (0.1.0.pre.2) sha256=31d318caff451a7fc61cb6f289018e1d729c45057ec9ff172cd70732bbddf7c0
+  rake_arbitre (0.2.0) sha256=4801688f4e5ad05849eebf28c12b7fa1b8f9e42b632a07cc29720eaceba4a429
   rake_dependencies (3.13.0) sha256=d90419908cf56c39d360c3b84936ec6e2c9f15a7fdb525ad36336a32e34ecd2a
   rake_factory (0.33.0) sha256=97980a19b4d9c56ff42448450830092b5be58b45d05bc847afea9821ceb51538
   rake_git (0.2.0) sha256=7c8da2920a50b3cf580bbfdb3095772e9fd96d64de33825f900fa2fd0a7b33aa
@@ -307,7 +307,7 @@ CHECKSUMS
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   ruby_git_crypt (0.1.0) sha256=3cc19af3def8976c80e9ae2b8bbc5e5ae3b511c0fc911697381419f7c3b6e5f4
   ruby_gpg2 (0.12.0) sha256=554fc34634ed03e59926c6f4d3bfb09bafb7ec907a1e1858e241bade27393729
-  rubyzip (3.7.1) sha256=483aa0f698822a290c0edf2aee6f41bc80870878cb5cd74af03b48d006c85e9e
+  rubyzip (3.10.1) sha256=918180eeb9187e367c0fa1953f256b3e6e4a04e8c26651645bb3b3e097df117e
   sawyer (0.9.3) sha256=0d0f19298408047037638639fe62f4794483fb04320269169bd41af2bdcf5e41
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   simplecov (1.3.2) sha256=2a22ec1759f1b8db60881a2e038758956fc69ef93ed669be0bde0678de6d0e85
